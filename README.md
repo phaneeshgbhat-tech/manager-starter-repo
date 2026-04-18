@@ -22,4 +22,4 @@ Complete this README.md with the commands you used to complete the tasks above.
 7. git add .
 8. git commit -m "files updated"
 9. git push origin phaneesh
-10. pull request through github
+10. git pull origin phaneesh
