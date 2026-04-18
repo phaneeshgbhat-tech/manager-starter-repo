@@ -13,3 +13,13 @@ Practice the professional "Feature Branch" workflow by forking, cloning, and con
 
 ### Command History 
 Complete this README.md with the commands you used to complete the tasks above. 
+1. Fork is done through github
+2. git clone https://github.com/phaneeshgbhat-tech/manager-starter-repo.git
+3. `index.html` updated
+4. git checkout -b phaneesh
+5. git branch 
+6. git status
+7. git add .
+8. git commit -m "files updated"
+9. git push origin phaneesh
+10. pull request through github
